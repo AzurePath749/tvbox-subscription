@@ -4,7 +4,7 @@
 
 ## 订阅
 
-首次成功运行后，使用 [电视盒子固定 Clash Meta 订阅](https://raw.githubusercontent.com/AzurePath749/tvbox-subscription/main/dist/tvbox.yaml)。[运行状态](https://raw.githubusercontent.com/AzurePath749/tvbox-subscription/main/dist/status.json) 记录本轮更新时间和通过的节点数量。GitHub Actions 定时在每天 UTC 00:17、06:17、12:17、18:17 构建订阅，实际触发时间可能有延迟。也可在 [Build TVBox subscription](https://github.com/AzurePath749/tvbox-subscription/actions) 页面手动运行。
+使用 [电视盒子固定 Clash Meta 订阅](https://azurepath749.github.io/tvbox-subscription/tvbox.yaml)。[运行状态](https://azurepath749.github.io/tvbox-subscription/status.json) 记录本轮更新时间和通过的节点数量。GitHub Actions 定时在每天 UTC 00:17、06:17、12:17、18:17 构建订阅并发布到 GitHub Pages，实际触发时间可能有延迟。也可在 [Build TVBox subscription](https://github.com/AzurePath749/tvbox-subscription/actions) 页面手动运行。原始仓库文件保留在 [Raw 订阅](https://raw.githubusercontent.com/AzurePath749/tvbox-subscription/main/dist/tvbox.yaml)。
 
 ## 筛选行为
 

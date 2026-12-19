@@ -84,3 +84,22 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Update measured TVBox subscription'
           git push
+      - name: Package the published subscription for Pages
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  pages:
+    needs: publish
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish HTTPS subscription URL
+        id: deployment
+        uses: actions/deploy-pages@v4
