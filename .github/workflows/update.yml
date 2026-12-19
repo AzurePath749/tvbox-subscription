@@ -1,0 +1,86 @@
+name: Build TVBox subscription
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+  push:
+    paths:
+      - update.py
+      - .github/workflows/update.yml
+
+concurrency:
+  group: subscription-publication
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install YAML dependency
+        run: python -m pip install PyYAML==6.0.2
+      - name: Cache verified subs-check release
+        uses: actions/cache@v4
+        with:
+          path: .runtime/subs-check_Linux_x86_64.tar.gz
+          key: subs-check-v1.6.6-linux-x86_64
+      - name: Prepare subs-check v1.6.6
+        run: |
+          set -euo pipefail
+          mkdir -p .runtime
+          cd .runtime
+          archive=subs-check_Linux_x86_64.tar.gz
+          if [ ! -f "$archive" ]; then
+            curl --fail --silent --show-error --location --max-time 120 --retry 2 \
+              https://github.com/beck-8/subs-check/releases/download/v1.6.6/"$archive" -o "$archive"
+          fi
+          echo '5497f03d5535515562fe1f037d2ba230c2f62b14e08a97bd004213c1d993cec6  subs-check_Linux_x86_64.tar.gz' | sha256sum --check
+          tar -xzf "$archive" --no-same-owner
+          test -x subs-check
+      - name: Aggregate, measure and generate profile
+        run: python update.py --engine .runtime/subs-check --output dist
+      - name: Store fresh subscription
+        uses: actions/upload-artifact@v4
+        with:
+          name: subscription
+          path: |
+            dist/tvbox.yaml
+            dist/status.json
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: subscription
+          path: dist
+      - name: Publish nonempty checked profile
+        run: |
+          set -euo pipefail
+          test -s dist/tvbox.yaml
+          git add -- dist/tvbox.yaml dist/status.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update measured TVBox subscription'
+          git push
