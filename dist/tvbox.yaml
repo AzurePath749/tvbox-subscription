@@ -1,0 +1,377 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: false
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+  - '*.lan'
+  - '*.local'
+  - localhost
+  nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+proxies:
+- name: ProxyPool-025 | 6.1MB/s
+  type: vmess
+  server: 45.43.206.89
+  port: 1270
+  udp: false
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  servername: xmfhlpy.com
+- name: NoMoreWalls-023 | 5.4MB/s
+  type: ss
+  server: 176.126.194.45
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: Zhuhai-016 | 3.9MB/s
+  type: ss
+  server: 76.9.109.72
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: Pawdroid-006 | 3.8MB/s
+  type: ss
+  server: 76.9.109.9
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ProxyPool-013 | 3.1MB/s
+  type: ss
+  server: 178.93.212.72
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: Zhuhai-007 | 2.7MB/s
+  type: vmess
+  server: 178.93.212.35
+  port: 1270
+  udp: false
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  servername: xmfhlpy.com
+- name: ProxyPool-012 | 2.3MB/s
+  type: ss
+  server: 185.155.103.209
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: Zhuhai-005 | 1.2MB/s
+  type: ss
+  server: 178.93.212.108
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: Zhuhai-006 | 1.1MB/s
+  type: vmess
+  server: 178.93.212.69
+  port: 11371
+  udp: false
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  servername: xmfhlpy.com
+- name: ProxyPool-016 | 1.1MB/s
+  type: vless
+  server: 40.27.216.7
+  port: 52014
+  udp: false
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  skip-cert-verify: false
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: Barabama-nodev2ray-009 | 1.0MB/s
+  type: vmess
+  server: 67.220.85.46
+  port: 18000
+  udp: false
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+- name: NoMoreWalls-012 | 1.0MB/s
+  type: vless
+  server: 138.124.86.230
+  port: 48115
+  udp: false
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  tls: true
+  skip-cert-verify: false
+  servername: 138-124-86-230.sslip.io
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+- name: Barabama-freeclashnode-011 | 1.0MB/s
+  type: ss
+  server: 185.215.132.18
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ProxyPool-019 | 0.7MB/s
+  type: vmess
+  server: 64.204.147.51
+  port: 11371
+  udp: false
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  servername: xmfhlpy.com
+- name: ermaozi-018 | 0.7MB/s
+  type: ss
+  server: 38.114.120.221
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: Pawdroid-004 | 0.7MB/s
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ProxyPool-001 | 0.7MB/s
+  type: ss
+  server: 64.204.147.63
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NoMoreWalls-024 | 0.7MB/s
+  type: vmess
+  server: 151.247.78.71
+  port: 1270
+  udp: false
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  servername: xmfhlpy.com
+- name: Barabama-nodev2ray-022 | 0.7MB/s
+  type: vmess
+  server: 91.134.35.72
+  port: 1270
+  udp: false
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  servername: xmfhlpy.com
+- name: ProxyPool-014 | 0.6MB/s
+  type: vless
+  server: 64.204.147.133
+  port: 52014
+  udp: false
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  skip-cert-verify: false
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: ProxyPool-021 | 0.6MB/s
+  type: vmess
+  server: 64.204.147.222
+  port: 11371
+  udp: false
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  servername: xmfhlpy.com
+- name: Barabama-freeclashnode-020 | 0.6MB/s
+  type: ss
+  server: 162.251.60.26
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ProxyPool-007 | 0.6MB/s
+  type: vmess
+  server: 64.204.147.123
+  port: 11371
+  udp: false
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  servername: xmfhlpy.com
+- name: NoMoreWalls-015 | 0.6MB/s
+  type: ss
+  server: 82.38.31.216
+  port: 8080
+  udp: false
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: ermaozi-008 | 0.5MB/s
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ProxyPool-004 | 0.5MB/s
+  type: vmess
+  server: 151.242.31.150
+  port: 11371
+  udp: false
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  servername: xmfhlpy.com
+- name: Barabama-nodev2ray-003 | 0.5MB/s
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: Pawdroid-007 | 0.5MB/s
+  type: ss
+  server: 202.50.253.119
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ProxyPool-009 | 0.5MB/s
+  type: vless
+  server: 170.62.194.100
+  port: 443
+  udp: false
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  tls: true
+  skip-cert-verify: false
+  servername: anytype.io
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  flow: xtls-rprx-vision
+- name: NoMoreWalls-010 | 0.5MB/s
+  type: ss
+  server: 82.153.233.45
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+proxy-groups:
+- name: Auto
+  type: url-test
+  proxies:
+  - ProxyPool-025 | 6.1MB/s
+  - NoMoreWalls-023 | 5.4MB/s
+  - Zhuhai-016 | 3.9MB/s
+  - Pawdroid-006 | 3.8MB/s
+  - ProxyPool-013 | 3.1MB/s
+  - Zhuhai-007 | 2.7MB/s
+  - ProxyPool-012 | 2.3MB/s
+  - Zhuhai-005 | 1.2MB/s
+  - Zhuhai-006 | 1.1MB/s
+  - ProxyPool-016 | 1.1MB/s
+  - Barabama-nodev2ray-009 | 1.0MB/s
+  - NoMoreWalls-012 | 1.0MB/s
+  - Barabama-freeclashnode-011 | 1.0MB/s
+  - ProxyPool-019 | 0.7MB/s
+  - ermaozi-018 | 0.7MB/s
+  - Pawdroid-004 | 0.7MB/s
+  - ProxyPool-001 | 0.7MB/s
+  - NoMoreWalls-024 | 0.7MB/s
+  - Barabama-nodev2ray-022 | 0.7MB/s
+  - ProxyPool-014 | 0.6MB/s
+  - ProxyPool-021 | 0.6MB/s
+  - Barabama-freeclashnode-020 | 0.6MB/s
+  - ProxyPool-007 | 0.6MB/s
+  - NoMoreWalls-015 | 0.6MB/s
+  - ermaozi-008 | 0.5MB/s
+  - ProxyPool-004 | 0.5MB/s
+  - Barabama-nodev2ray-003 | 0.5MB/s
+  - Pawdroid-007 | 0.5MB/s
+  - ProxyPool-009 | 0.5MB/s
+  - NoMoreWalls-010 | 0.5MB/s
+  url: https://www.gstatic.com/generate_204
+  interval: 600
+  tolerance: 100
+  lazy: true
+- name: YouTube
+  type: select
+  proxies:
+  - Auto
+  - ProxyPool-025 | 6.1MB/s
+  - NoMoreWalls-023 | 5.4MB/s
+  - Zhuhai-016 | 3.9MB/s
+  - Pawdroid-006 | 3.8MB/s
+  - ProxyPool-013 | 3.1MB/s
+  - Zhuhai-007 | 2.7MB/s
+  - ProxyPool-012 | 2.3MB/s
+  - Zhuhai-005 | 1.2MB/s
+  - Zhuhai-006 | 1.1MB/s
+  - ProxyPool-016 | 1.1MB/s
+  - Barabama-nodev2ray-009 | 1.0MB/s
+  - NoMoreWalls-012 | 1.0MB/s
+  - Barabama-freeclashnode-011 | 1.0MB/s
+  - ProxyPool-019 | 0.7MB/s
+  - ermaozi-018 | 0.7MB/s
+  - Pawdroid-004 | 0.7MB/s
+  - ProxyPool-001 | 0.7MB/s
+  - NoMoreWalls-024 | 0.7MB/s
+  - Barabama-nodev2ray-022 | 0.7MB/s
+  - ProxyPool-014 | 0.6MB/s
+  - ProxyPool-021 | 0.6MB/s
+  - Barabama-freeclashnode-020 | 0.6MB/s
+  - ProxyPool-007 | 0.6MB/s
+  - NoMoreWalls-015 | 0.6MB/s
+  - ermaozi-008 | 0.5MB/s
+  - ProxyPool-004 | 0.5MB/s
+  - Barabama-nodev2ray-003 | 0.5MB/s
+  - Pawdroid-007 | 0.5MB/s
+  - ProxyPool-009 | 0.5MB/s
+  - NoMoreWalls-010 | 0.5MB/s
+rules:
+- DOMAIN-SUFFIX,youtube.com,YouTube
+- DOMAIN-SUFFIX,youtu.be,YouTube
+- DOMAIN-SUFFIX,googlevideo.com,YouTube
+- DOMAIN-SUFFIX,ytimg.com,YouTube
+- DOMAIN-SUFFIX,youtube-nocookie.com,YouTube
+- DOMAIN-SUFFIX,ggpht.com,YouTube
+- DOMAIN-SUFFIX,googleapis.com,YouTube
+- DOMAIN-SUFFIX,gstatic.com,YouTube
+- DOMAIN-SUFFIX,google.com,YouTube
+- MATCH,DIRECT
