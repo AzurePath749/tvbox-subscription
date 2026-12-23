@@ -16,16 +16,9 @@ dns:
   - 223.5.5.5
   - 119.29.29.29
 proxies:
-- name: Barabama-freeclashnode-021 | 7.9MB/s
-  type: ss
-  server: 162.211.121.69
-  port: 19999
-  udp: false
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: Barabama-nodev2ray-008 | 5.8MB/s
+- name: Barabama-nodev2ray-018 | 12.3MB/s
   type: vmess
-  server: 173.232.182.132
+  server: 45.43.206.51
   port: 11371
   udp: false
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -34,48 +27,9 @@ proxies:
   tls: true
   skip-cert-verify: false
   servername: xmfhlpy.com
-- name: Barabama-nodev2ray-026 | 5.5MB/s
-  type: ss
-  server: 172.111.38.133
-  port: 19999
-  udp: false
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: Barabama-freeclashnode-012 | 5.4MB/s
-  type: ss
-  server: 172.111.36.222
-  port: 19999
-  udp: false
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: Barabama-nodev2ray-011 | 5.0MB/s
-  type: ss
-  server: 172.111.38.130
-  port: 19999
-  udp: false
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: Barabama-freeclashnode-015 | 5.0MB/s
+- name: Barabama-nodev2ray-025 | 3.8MB/s
   type: vmess
-  server: 38.107.226.154
-  port: 1270
-  udp: false
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  servername: xmfhlpy.com
-- name: ProxyPool-016 | 4.0MB/s
-  type: ss
-  server: 178.93.231.9
-  port: 19999
-  udp: false
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: Barabama-freeclashnode-016 | 4.0MB/s
-  type: vmess
-  server: 216.152.149.160
+  server: 76.9.109.15
   port: 11371
   udp: false
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -84,20 +38,23 @@ proxies:
   tls: true
   skip-cert-verify: false
   servername: xmfhlpy.com
-- name: Barabama-nodev2ray-006 | 3.3MB/s
-  type: vmess
-  server: 178.93.212.98
-  port: 1270
+- name: Barabama-nodev2ray-016 | 3.6MB/s
+  type: ss
+  server: 199.189.85.72
+  port: 19999
   udp: false
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  servername: xmfhlpy.com
-- name: Pawdroid-003 | 2.8MB/s
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NoMoreWalls-004 | 3.2MB/s
+  type: ss
+  server: 178.93.212.27
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: Barabama-freeclashnode-031 | 3.1MB/s
   type: vmess
-  server: 40.27.216.51
+  server: 40.27.216.33
   port: 11371
   udp: false
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -106,23 +63,62 @@ proxies:
   tls: true
   skip-cert-verify: false
   servername: xmfhlpy.com
-- name: Barabama-freeclashnode-024 | 1.6MB/s
+- name: Barabama-nodev2ray-007 | 3.0MB/s
   type: ss
-  server: 23.154.136.86
+  server: 167.88.62.120
   port: 19999
   udp: false
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: Barabama-freeclashnode-002 | 1.5MB/s
+- name: ProxyPool-016 | 3.0MB/s
   type: ss
-  server: 67.220.85.84
+  server: 40.27.216.18
   port: 19999
   udp: false
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: Barabama-nodev2ray-007 | 1.5MB/s
+- name: ProxyPool-005 | 2.9MB/s
+  type: vless
+  server: 178.93.212.169
+  port: 52014
+  udp: false
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  skip-cert-verify: false
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: Barabama-freeclashnode-007 | 2.9MB/s
+  type: ss
+  server: 68.233.32.20
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NoMoreWalls-009 | 1.3MB/s
   type: vmess
-  server: 38.86.135.125
+  server: 76.9.109.42
+  port: 11371
+  udp: false
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  servername: xmfhlpy.com
+- name: Barabama-freeclashnode-019 | 1.3MB/s
+  type: ss
+  server: 162.251.60.31
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NoMoreWalls-023 | 1.3MB/s
+  type: vmess
+  server: 76.9.109.35
   port: 1270
   udp: false
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -131,21 +127,68 @@ proxies:
   tls: true
   skip-cert-verify: false
   servername: xmfhlpy.com
+- name: Pawdroid-004 | 1.2MB/s
+  type: ss
+  server: 176.116.32.9
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: Barabama-freeclashnode-011 | 1.2MB/s
+  type: vmess
+  server: 178.93.212.159
+  port: 11371
+  udp: false
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  servername: xmfhlpy.com
+- name: ermaozi-023 | 1.2MB/s
+  type: ss
+  server: 38.99.82.25
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: Barabama-nodev2ray-004 | 1.0MB/s
+  type: ss
+  server: 172.99.190.21
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ProxyPool-019 | 1.0MB/s
+  type: vless
+  server: 99.80.253.204
+  port: 443
+  udp: false
+  uuid: 8fc5c745-cc94-42f1-b162-9e8c58701ec7
+  tls: true
+  skip-cert-verify: false
+  servername: aws59-8a46.ir-learn.com
   client-fingerprint: chrome
-- name: ProxyPool-018 | 1.2MB/s
-  type: vmess
-  server: 40.27.216.62
-  port: 1270
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag
+- name: Barabama-freeclashnode-009 | 0.9MB/s
+  type: ss
+  server: 38.109.228.201
+  port: 19999
   udp: false
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  servername: xmfhlpy.com
-- name: ProxyPool-004 | 1.1MB/s
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ermaozi-022 | 0.9MB/s
+  type: ss
+  server: 23.162.152.22
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NoMoreWalls-001 | 0.8MB/s
   type: vmess
-  server: 151.242.20.33
+  server: 185.164.175.133
   port: 11371
   udp: false
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -154,94 +197,23 @@ proxies:
   tls: true
   skip-cert-verify: false
   servername: xmfhlpy.com
-- name: ermaozi-006 | 1.0MB/s
-  type: ss
-  server: 151.241.19.36
-  port: 19999
+- name: ProxyPool-003 | 0.7MB/s
+  type: vless
+  server: 202.50.253.70
+  port: 52014
   udp: false
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: Barabama-nodev2ray-009 | 1.0MB/s
-  type: ss
-  server: 38.68.134.64
-  port: 19999
-  udp: false
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NoMoreWalls-023 | 1.0MB/s
-  type: ss
-  server: 185.122.130.9
-  port: 19999
-  udp: false
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NoMoreWalls-027 | 1.0MB/s
-  type: ss
-  server: 158.173.196.82
-  port: 19999
-  udp: false
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: Barabama-nodev2ray-016 | 1.0MB/s
-  type: vmess
-  server: 158.173.140.208
-  port: 1270
-  udp: false
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
   skip-cert-verify: false
-  servername: xmfhlpy.com
-- name: Barabama-freeclashnode-006 | 1.0MB/s
-  type: ss
-  server: 66.163.123.20
-  port: 19999
-  udp: false
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: ermaozi-005 | 0.9MB/s
-  type: ss
-  server: 151.242.31.81
-  port: 19999
-  udp: false
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: NoMoreWalls-015 | 0.9MB/s
-  type: ss
-  server: 45.159.13.9
-  port: 19999
-  udp: false
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: ermaozi-010 | 0.9MB/s
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: ProxyPool-021 | 0.7MB/s
   type: vmess
-  server: 64.204.147.71
-  port: 1270
-  udp: false
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  servername: xmfhlpy.com
-- name: ermaozi-016 | 0.9MB/s
-  type: ss
-  server: 38.109.228.110
-  port: 19999
-  udp: false
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: ermaozi-008 | 0.8MB/s
-  type: ss
-  server: 82.38.31.213
-  port: 8080
-  udp: false
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: ProxyPool-012 | 0.7MB/s
-  type: vmess
-  server: 185.164.175.114
+  server: 138.199.55.236
   port: 11371
   udp: false
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -250,16 +222,51 @@ proxies:
   tls: true
   skip-cert-verify: false
   servername: xmfhlpy.com
-- name: ermaozi-028 | 0.7MB/s
+- name: Barabama-nodev2ray-022 | 0.7MB/s
   type: ss
-  server: 193.29.139.198
+  server: 202.50.253.72
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: NoMoreWalls-011 | 0.7MB/s
+  type: ss
+  server: 178.94.213.18
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ermaozi-027 | 0.7MB/s
+  type: ss
+  server: 82.38.31.203
   port: 8080
   udp: false
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: Barabama-freeclashnode-010 | 0.7MB/s
+- name: Barabama-freeclashnode-026 | 0.7MB/s
   type: ss
-  server: 79.176.255.9
+  server: 151.242.31.171
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ProxyPool-011 | 0.7MB/s
+  type: vless
+  server: 164.37.216.16
+  port: 52014
+  udp: false
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  skip-cert-verify: false
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  flow: xtls-rprx-vision
+- name: NoMoreWalls-014 | 0.6MB/s
+  type: ss
+  server: 82.153.233.63
   port: 19999
   udp: false
   cipher: aes-256-gcm
@@ -271,40 +278,47 @@ proxies:
   udp: false
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: ermaozi-019 | 0.6MB/s
+  type: ss
+  server: 152.233.3.33
+  port: 19999
+  udp: false
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: Auto
   type: url-test
   proxies:
-  - Barabama-freeclashnode-021 | 7.9MB/s
-  - Barabama-nodev2ray-008 | 5.8MB/s
-  - Barabama-nodev2ray-026 | 5.5MB/s
-  - Barabama-freeclashnode-012 | 5.4MB/s
-  - Barabama-nodev2ray-011 | 5.0MB/s
-  - Barabama-freeclashnode-015 | 5.0MB/s
-  - ProxyPool-016 | 4.0MB/s
-  - Barabama-freeclashnode-016 | 4.0MB/s
-  - Barabama-nodev2ray-006 | 3.3MB/s
-  - Pawdroid-003 | 2.8MB/s
-  - Barabama-freeclashnode-024 | 1.6MB/s
-  - Barabama-freeclashnode-002 | 1.5MB/s
-  - Barabama-nodev2ray-007 | 1.5MB/s
-  - ProxyPool-018 | 1.2MB/s
-  - ProxyPool-004 | 1.1MB/s
-  - ermaozi-006 | 1.0MB/s
-  - Barabama-nodev2ray-009 | 1.0MB/s
-  - NoMoreWalls-023 | 1.0MB/s
-  - NoMoreWalls-027 | 1.0MB/s
-  - Barabama-nodev2ray-016 | 1.0MB/s
-  - Barabama-freeclashnode-006 | 1.0MB/s
-  - ermaozi-005 | 0.9MB/s
-  - NoMoreWalls-015 | 0.9MB/s
-  - ermaozi-010 | 0.9MB/s
-  - ermaozi-016 | 0.9MB/s
-  - ermaozi-008 | 0.8MB/s
-  - ProxyPool-012 | 0.7MB/s
-  - ermaozi-028 | 0.7MB/s
-  - Barabama-freeclashnode-010 | 0.7MB/s
+  - Barabama-nodev2ray-018 | 12.3MB/s
+  - Barabama-nodev2ray-025 | 3.8MB/s
+  - Barabama-nodev2ray-016 | 3.6MB/s
+  - NoMoreWalls-004 | 3.2MB/s
+  - Barabama-freeclashnode-031 | 3.1MB/s
+  - Barabama-nodev2ray-007 | 3.0MB/s
+  - ProxyPool-016 | 3.0MB/s
+  - ProxyPool-005 | 2.9MB/s
+  - Barabama-freeclashnode-007 | 2.9MB/s
+  - NoMoreWalls-009 | 1.3MB/s
+  - Barabama-freeclashnode-019 | 1.3MB/s
+  - NoMoreWalls-023 | 1.3MB/s
+  - Pawdroid-004 | 1.2MB/s
+  - Barabama-freeclashnode-011 | 1.2MB/s
+  - ermaozi-023 | 1.2MB/s
+  - Barabama-nodev2ray-004 | 1.0MB/s
+  - ProxyPool-019 | 1.0MB/s
+  - Barabama-freeclashnode-009 | 0.9MB/s
+  - ermaozi-022 | 0.9MB/s
+  - NoMoreWalls-001 | 0.8MB/s
+  - ProxyPool-003 | 0.7MB/s
+  - ProxyPool-021 | 0.7MB/s
+  - Barabama-nodev2ray-022 | 0.7MB/s
+  - NoMoreWalls-011 | 0.7MB/s
+  - ermaozi-027 | 0.7MB/s
+  - Barabama-freeclashnode-026 | 0.7MB/s
+  - ProxyPool-011 | 0.7MB/s
+  - NoMoreWalls-014 | 0.6MB/s
   - ermaozi-003 | 0.6MB/s
+  - ermaozi-019 | 0.6MB/s
   url: https://www.gstatic.com/generate_204
   interval: 600
   tolerance: 100
@@ -313,36 +327,36 @@ proxy-groups:
   type: select
   proxies:
   - Auto
-  - Barabama-freeclashnode-021 | 7.9MB/s
-  - Barabama-nodev2ray-008 | 5.8MB/s
-  - Barabama-nodev2ray-026 | 5.5MB/s
-  - Barabama-freeclashnode-012 | 5.4MB/s
-  - Barabama-nodev2ray-011 | 5.0MB/s
-  - Barabama-freeclashnode-015 | 5.0MB/s
-  - ProxyPool-016 | 4.0MB/s
-  - Barabama-freeclashnode-016 | 4.0MB/s
-  - Barabama-nodev2ray-006 | 3.3MB/s
-  - Pawdroid-003 | 2.8MB/s
-  - Barabama-freeclashnode-024 | 1.6MB/s
-  - Barabama-freeclashnode-002 | 1.5MB/s
-  - Barabama-nodev2ray-007 | 1.5MB/s
-  - ProxyPool-018 | 1.2MB/s
-  - ProxyPool-004 | 1.1MB/s
-  - ermaozi-006 | 1.0MB/s
-  - Barabama-nodev2ray-009 | 1.0MB/s
-  - NoMoreWalls-023 | 1.0MB/s
-  - NoMoreWalls-027 | 1.0MB/s
-  - Barabama-nodev2ray-016 | 1.0MB/s
-  - Barabama-freeclashnode-006 | 1.0MB/s
-  - ermaozi-005 | 0.9MB/s
-  - NoMoreWalls-015 | 0.9MB/s
-  - ermaozi-010 | 0.9MB/s
-  - ermaozi-016 | 0.9MB/s
-  - ermaozi-008 | 0.8MB/s
-  - ProxyPool-012 | 0.7MB/s
-  - ermaozi-028 | 0.7MB/s
-  - Barabama-freeclashnode-010 | 0.7MB/s
+  - Barabama-nodev2ray-018 | 12.3MB/s
+  - Barabama-nodev2ray-025 | 3.8MB/s
+  - Barabama-nodev2ray-016 | 3.6MB/s
+  - NoMoreWalls-004 | 3.2MB/s
+  - Barabama-freeclashnode-031 | 3.1MB/s
+  - Barabama-nodev2ray-007 | 3.0MB/s
+  - ProxyPool-016 | 3.0MB/s
+  - ProxyPool-005 | 2.9MB/s
+  - Barabama-freeclashnode-007 | 2.9MB/s
+  - NoMoreWalls-009 | 1.3MB/s
+  - Barabama-freeclashnode-019 | 1.3MB/s
+  - NoMoreWalls-023 | 1.3MB/s
+  - Pawdroid-004 | 1.2MB/s
+  - Barabama-freeclashnode-011 | 1.2MB/s
+  - ermaozi-023 | 1.2MB/s
+  - Barabama-nodev2ray-004 | 1.0MB/s
+  - ProxyPool-019 | 1.0MB/s
+  - Barabama-freeclashnode-009 | 0.9MB/s
+  - ermaozi-022 | 0.9MB/s
+  - NoMoreWalls-001 | 0.8MB/s
+  - ProxyPool-003 | 0.7MB/s
+  - ProxyPool-021 | 0.7MB/s
+  - Barabama-nodev2ray-022 | 0.7MB/s
+  - NoMoreWalls-011 | 0.7MB/s
+  - ermaozi-027 | 0.7MB/s
+  - Barabama-freeclashnode-026 | 0.7MB/s
+  - ProxyPool-011 | 0.7MB/s
+  - NoMoreWalls-014 | 0.6MB/s
   - ermaozi-003 | 0.6MB/s
+  - ermaozi-019 | 0.6MB/s
 rules:
 - DOMAIN-SUFFIX,youtube.com,YouTube
 - DOMAIN-SUFFIX,youtu.be,YouTube
